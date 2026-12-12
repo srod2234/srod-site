@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Sean Rodriguez · AI automation</title>
+<meta name="claude:search" content="A one-page portfolio site for an AI automation builder who automates reports, admin and everyday business workflows for small businesses. It features a case study of an automated weekly dealer performance report, with a drawn pipeline, before-and-after time bars and a sample report. Deep green hero with lime and coral accents; like a freelancer or consultant portfolio.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Sean Rodriguez builds AI automations for small businesses: reports, admin and everyday business workflows, with a person approving anything that goes out.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--green:#00463c;--green2:#0b5a4d;--lime:#e6f5c8;--coral:#ff6f59;
+  --bg:light-dark(#ffffff,#0d1714);--ink:light-dark(#10201c,#e9f1ee);--soft:light-dark(#4b5d58,#a9bdb6);
+  --line:light-dark(#dfe7e4,#22342f);--panel:light-dark(#f3f7f5,#13221e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Inter Tight",Inter,system-ui,sans-serif;font-weight:700;line-height:1.05;margin:0}
+h1{font-size:clamp(34px,5.2vw,54px);letter-spacing:-.02em}
+h2{font-size:clamp(28px,3.6vw,42px);letter-spacing:-.015em}
+h3{font-size:20px;line-height:1.2}
+p{margin:0}
+a{color:inherit}
+img,svg{max-width:100%}
+.band{padding-block:clamp(40px,6vw,88px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+
+/* nav + hero */
+.hero{background:var(--green);color:#fff}
+nav{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:18px max(5vw,16px);max-width:1240px;margin:0 auto}
+.brand{font:700 20px "Inter Tight",Inter,sans-serif;text-decoration:none;color:#fff}
+.brand span{color:var(--lime)}
+nav ul{display:flex;gap:6px 22px;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+nav a{text-decoration:none;color:#d9ece6;font-weight:500;display:inline-block;padding:10px 0}
+nav a:hover{color:#fff}
+.hgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(24px,4vw,56px);align-items:center;max-width:1240px;margin:0 auto;padding:clamp(16px,3vw,40px) max(5vw,16px) clamp(48px,7vw,96px)}
+.hero p.lead{font-size:clamp(17px,1.6vw,19px);color:#d9ece6;margin-top:20px;max-width:34em}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:10px;font-weight:600;text-decoration:none}
+.btn.main{background:var(--lime);color:var(--green)}
+.btn.alt{border:1.5px solid #7fb3a6;color:#fff}
+.btn:hover{filter:brightness(1.06)}
+.facts{display:flex;gap:10px 26px;flex-wrap:wrap;margin-top:34px;color:#b9d8cf;font-size:15px}
+.facts b{color:#fff;font-weight:600}
+.pic{background:var(--green2);border-radius:20px;padding:clamp(10px,2vw,20px)}
+.pic svg{display:block;width:100%;height:auto}
+
+/* case study */
+.kicker{color:var(--coral);font-weight:600;margin-bottom:12px}
+.intro{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:start}
+.intro p{color:var(--soft);font-size:17px;margin-top:18px;max-width:38em}
+.figs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px;background:var(--line);border-radius:14px;overflow:hidden}
+.figs div{background:var(--bg);padding:22px 20px}
+.figs b{display:block;font:700 clamp(30px,3.4vw,40px)/1 "Inter Tight",Inter,sans-serif;color:var(--green)}
+:root[data-theme=dark] .figs b{color:var(--lime)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .figs b{color:var(--lime)}}
+.figs span{display:block;color:var(--soft);font-size:14px;margin-top:8px}
+.figs div.hot b{color:var(--coral)}
+
+.steps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;margin-top:clamp(36px,5vw,60px);counter-reset:s}
+.step{background:var(--panel);border-radius:14px;padding:20px 18px}
+.step h3{font-size:17px}
+.step h3::before{counter-increment:s;content:counter(s);display:inline-grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--green);color:#fff;font-size:14px;margin-right:10px;vertical-align:1px}
+.step p{color:var(--soft);font-size:15px;margin-top:10px}
+
+.compare{margin-top:clamp(36px,5vw,60px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
+.bars{display:grid;gap:18px;margin-top:20px}
+.bar .lab{display:flex;justify-content:space-between;gap:12px;font-weight:500;margin-bottom:6px}
+.bar .lab em{font-style:normal;color:var(--soft);font-weight:400}
+.track{background:var(--panel);border-radius:8px;height:34px;overflow:hidden}
+.fill{height:100%;border-radius:8px;background:var(--coral)}
+.fill.after{background:var(--green)}
+:root[data-theme=dark] .fill.after{background:var(--lime)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .fill.after{background:var(--lime)}}
+.note{color:var(--soft);font-size:14px;margin-top:14px}
+
+/* sample report */
+.report{background:#fff;color:#333;border-radius:14px;box-shadow:0 18px 40px -18px rgba(0,40,30,.35);border:1px solid var(--line);overflow:hidden}
+.rhead{display:flex;justify-content:space-between;align-items:flex-end;gap:10px;padding:16px 18px 12px;border-bottom:2px solid #111;flex-wrap:wrap}
+.rhead b{font:700 14px "Inter Tight",Inter,sans-serif;color:#111;line-height:1.3}
+.rhead span{font-size:13px;color:#111;font-weight:600}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:13px}
+th{background:#7f7f7f;color:#fff;text-align:left;font-weight:700;padding:8px 8px;white-space:nowrap}
+td{padding:6px 8px;white-space:nowrap;border-bottom:1px solid #e2e2e2}
+tr.d td{font-weight:700;border-top:1px solid #ccc}
+tr.p td{color:#3b6fb6;border-bottom:0;padding-block:3px}
+tr.p td:first-child{padding-left:20px}
+.cap{font-size:13px;color:var(--soft);margin-top:10px}
+
+/* how + services */
+.how{background:var(--panel)}
+.grid4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(16px,2.5vw,28px);margin-top:30px}
+.grid4 h3{font-size:18px}
+.grid4 p{color:var(--soft);font-size:15px;margin-top:8px}
+.grid4 svg{width:40px;height:40px;margin-bottom:12px}
+.sub{color:var(--soft);font-size:17px;margin-top:14px;max-width:44em}
+.areas{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:30px}
+.card{border:1.5px solid var(--line);border-radius:16px;padding:24px}
+.card.lead{background:var(--green);color:#fff;border-color:var(--green)}
+.card.lead p,.card.lead li{color:#d9ece6}
+.card p{color:var(--soft);margin-top:10px}
+.card ul{margin:14px 0 0;padding-left:18px;color:var(--soft)}
+.card li{margin-top:6px}
+.care{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;margin-top:16px;background:var(--panel);border-radius:16px;padding:24px}
+.care div{max-width:46em}.care p{color:var(--soft);margin-top:8px}
+
+/* contact + footer */
+.contact{background:var(--green);color:#fff}
+.cgrid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.contact p{color:#d9ece6;margin-top:16px;font-size:17px;max-width:36em}
+.mail{background:var(--green2);border-radius:16px;padding:24px}
+.mail small{display:block;color:#b9d8cf;font-size:14px}
+.mail b{display:block;font:700 clamp(20px,2.4vw,26px) "Inter Tight",Inter,sans-serif;color:var(--lime);margin:6px 0 16px;overflow-wrap:anywhere}
+footer{background:#00382f;color:#9cc4b9;font-size:14px;padding:22px max(5vw,16px)}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+
+@media(max-width:980px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.grid4,.areas{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:820px){.hgrid,.intro,.compare,.cgrid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){.steps,.grid4,.areas{grid-template-columns:minmax(0,1fr)}.figs{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}nav ul{gap:0 16px}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <nav aria-label="Main">
+    <a class="brand" href="#top">Sean Rodriguez<span>.</span></a>
+    <ul>
+      <li><a href="#work">Work</a></li>
+      <li><a href="#how">How I work</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="hgrid" id="top">
+    <div>
+      <h1>I build AI automations that take the busywork out of running a small business</h1>
+      <p class="lead">Reports, admin and everyday business workflows that run on their own, with a person approving anything that matters before it goes out.</p>
+      <div class="cta">
+        <a class="btn main" href="#work">See a real project</a>
+        <a class="btn alt" href="#contact">Get in touch</a>
+      </div>
+      <div class="facts"><span><b>Reporting</b></span><span><b>Back office</b></span><span><b>Sales and customers</b></span><span><b>Operations</b></span></div>
+    </div>
+    <div class="pic" aria-label="Drawing of the weekly report pipeline: a web portal, an automated script, a PDF report, an approval step and an inbox">
+      <svg viewBox="0 0 560 420" role="img" aria-hidden="true">
+        <defs>
+          <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0e6656"/><stop offset="1" stop-color="#0b5a4d"/></linearGradient>
+          <linearGradient id="pdf" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9efe9"/></linearGradient>
+        </defs>
+        <rect width="560" height="420" rx="14" fill="url(#sky)"/>
+        <!-- flow line -->
+        <path d="M108 128 C 170 128, 170 210, 232 210 S 330 300, 392 300 S 470 210, 470 150" fill="none" stroke="#e6f5c8" stroke-width="3" stroke-dasharray="7 9" opacity=".7"/>
+        <!-- portal window -->
+        <ellipse cx="100" cy="196" rx="74" ry="9" fill="#003c33" opacity=".6"/>
+        <rect x="26" y="62" width="150" height="124" rx="10" fill="#f6faf7"/>
+        <rect x="26" y="62" width="150" height="24" rx="10" fill="#cfe3dc"/><rect x="26" y="76" width="150" height="10" fill="#cfe3dc"/>
+        <circle cx="40" cy="74" r="4" fill="#ff6f59"/><circle cx="53" cy="74" r="4" fill="#f5c45a"/><circle cx="66" cy="74" r="4" fill="#7cc79b"/>
+        <g fill="#c6d6d0"><rect x="38" y="98" width="126" height="9" rx="3"/><rect x="38" y="114" width="126" height="9" rx="3"/><rect x="38" y="130" width="126" height="9" rx="3"/><rect x="38" y="146" width="126" height="9" rx="3"/><rect x="38" y="162" width="80" height="9" rx="3"/></g>
+        <rect x="38" y="98" width="126" height="9" rx="3" fill="#7f9a92"/>
+        <text x="101" y="222" fill="#e6f5c8" font-family="Inter, sans-serif" font-size="14" font-weight="600" text-anchor="middle">Vendor portal</text>
+        <!-- script gear -->
+        <circle cx="236" cy="214" r="46" fill="#00463c"/>
+        <circle cx="236" cy="214" r="46" fill="none" stroke="#e6f5c8" stroke-width="2" opacity=".35"/>
+        <g transform="translate(236 214)" fill="#e6f5c8">
+          <path d="M-6 -30h12l2 8 7 3 7-5 8 8-5 7 3 7 8 2v12l-8 2-3 7 5 7-8 8-7-5-7 3-2 8h-12l-2-8-7-3-7 5-8-8 5-7-3-7-8-2v-12l8-2 3-7-5-7 8-8 7 5 7-3z"/>
+          <circle r="10" fill="#00463c"/>
+        </g>
+        <text x="236" y="286" fill="#e6f5c8" font-family="Inter, sans-serif" font-size="14" font-weight="600" text-anchor="middle">Script, Monday 6 AM</text>
+        <!-- pdf -->
+        <ellipse cx="398" cy="372" rx="52" ry="7" fill="#003c33" opacity=".6"/>
+        <path d="M352 236 h70 l24 24 v104 h-94z" fill="url(#pdf)"/>
+        <path d="M422 236 v24 h24z" fill="#c9d8d1"/>
+        <rect x="364" y="250" width="44" height="7" rx="2" fill="#00463c"/>
+        <g fill="#cdd9d4"><rect x="364" y="270" width="70" height="5" rx="2"/><rect x="364" y="282" width="70" height="5" rx="2"/><rect x="372" y="292" width="62" height="4" rx="2" fill="#a9c2e6"/><rect x="372" y="300" width="62" height="4" rx="2" fill="#a9c2e6"/><rect x="364" y="312" width="70" height="5" rx="2"/><rect x="372" y="322" width="62" height="4" rx="2" fill="#a9c2e6"/><rect x="364" y="334" width="70" height="5" rx="2"/></g>
+        <rect x="352" y="345" width="94" height="19" fill="#ff6f59"/>
+        <text x="399" y="359" fill="#fff" font-family="Inter Tight, Inter, sans-serif" font-size="12" font-weight="700" text-anchor="middle">PDF</text>
+        <text x="399" y="396" fill="#e6f5c8" font-family="Inter, sans-serif" font-size="14" font-weight="600" text-anchor="middle">Report built</text>
+        <!-- approval -->
+        <circle cx="474" cy="118" r="34" fill="#e6f5c8"/>
+        <path d="M458 118 l11 11 l21 -23" fill="none" stroke="#00463c" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+        <text x="474" y="174" fill="#e6f5c8" font-family="Inter, sans-serif" font-size="14" font-weight="600" text-anchor="middle">Manager approves</text>
+        <!-- inbox -->
+        <g transform="translate(410 24)">
+          <rect x="-150" y="0" width="74" height="48" rx="6" fill="#ffffff"/>
+          <path d="M-150 4 l37 24 l37 -24" fill="none" stroke="#00463c" stroke-width="3"/>
+          <circle cx="-78" cy="4" r="10" fill="#ff6f59"/><text x="-78" y="8.5" fill="#fff" font-family="Inter, sans-serif" font-size="12" font-weight="700" text-anchor="middle">4</text>
+        </g>
+        <path d="M444 86 C 420 70, 380 62, 338 60" fill="none" stroke="#e6f5c8" stroke-width="3" stroke-dasharray="7 9" opacity=".7"/>
+        <text x="296" y="100" fill="#e6f5c8" font-family="Inter, sans-serif" font-size="14" font-weight="600" text-anchor="middle">Sent to each team</text>
+      </svg>
+    </div>
+  </div>
+</header>
+
+<main>
+<section class="band" id="work">
+  <div class="wrap">
+    <div class="intro">
+      <div>
+        <p class="kicker">Featured project · a vehicle service contract agency</p>
+        <h2>A weekly dealer report that took hours now takes a five-minute review</h2>
+        <p>Every week, someone logged into a vendor portal with no export, copied dealer sales into a spreadsheet and formatted a branded PDF for each sales rep and for leadership. One question never got answered: which products each dealer actually sells. Answering it meant opening every dealer’s contracts and counting by hand.</p>
+        <p>I built a system that does the whole job on its own every Monday morning, and still lets a manager check each report before it goes out.</p>
+      </div>
+      <div class="figs" aria-label="Results">
+        <div><b>4</b><span>reports every Monday, one portal login</span></div>
+        <div><b>~120</b><span>dealers covered, with a product breakdown each</span></div>
+        <div class="hot"><b>8–15 h</b><span>of manual work a week, estimated, replaced</span></div>
+        <div><b>5 min</b><span>for a manager to review and approve</span></div>
+      </div>
+    </div>
+
+    <div class="steps">
+      <div class="step"><h3>Pull</h3><p>A script logs into the portal on a schedule and reads the sales tables for each report.</p></div>
+      <div class="step"><h3>Count</h3><p>It counts every dealer’s contracts by product for five periods, keeping counts only, never customer details.</p></div>
+      <div class="step"><h3>Check</h3><p>Each dealer’s product rows must add up to its totals before anything moves on.</p></div>
+      <div class="step"><h3>Approve</h3><p>A manager gets each PDF by email and clicks Send or Don’t send.</p></div>
+      <div class="step"><h3>Deliver</h3><p>Approved reports go to each team. Failures or silence trigger alerts.</p></div>
+    </div>
+
+    <div class="compare">
+      <div>
+        <h3>Time each week</h3>
+        <div class="bars">
+          <div class="bar"><div class="lab">Before: built by hand <em>8–15 hours</em></div><div class="track"><div class="fill" style="width:100%"></div></div></div>
+          <div class="bar"><div class="lab">After: review and approve <em>about 5 minutes</em></div><div class="track"><div class="fill after" style="width:1.5%;min-width:10px"></div></div></div>
+        </div>
+        <p class="note">Before is an estimate for four reports with product breakdowns. Most of it is the product counts, which in practice rarely got done at all.</p>
+        <p class="note">Built with an AI coding assistant, Node.js and Playwright, n8n for the approval emails, on a small cloud server with outside monitoring.</p>
+      </div>
+      <div>
+        <div class="report" aria-label="Sample report excerpt">
+          <div class="rhead"><b>DEALER PERFORMANCE REPORT<br>AGENT: SAMPLE GROUP</b><span>AS OF DATE: 12/14/26</span></div>
+          <div class="scroll">
+            <table>
+              <thead><tr><th>Dealer</th><th>Group</th><th>MTD</th><th>Nov</th><th>Oct</th><th>YTD</th><th>Last YTD</th></tr></thead>
+              <tbody id="rows"></tbody>
+            </table>
+          </div>
+        </div>
+        <p class="cap">Sample excerpt with made-up dealers and numbers. Indented rows show each dealer’s sales by product.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band how" id="how">
+  <div class="wrap">
+    <h2>How I work</h2>
+    <div class="grid4">
+      <div>
+        <svg viewBox="0 0 40 40" aria-hidden="true"><rect x="4" y="8" width="32" height="24" rx="5" fill="#00463c"/><rect x="10" y="15" width="12" height="4" rx="2" fill="#e6f5c8"/><rect x="10" y="22" width="20" height="4" rx="2" fill="#e6f5c8"/></svg>
+        <h3>Start with one painful task</h3><p>We pick the report or chore your team dreads most and automate that first, small enough to work within weeks.</p>
+      </div>
+      <div>
+        <svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="#00463c"/><path d="M12 20l6 6 11-12" fill="none" stroke="#e6f5c8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <h3>A person approves</h3><p>Nothing goes to customers or leadership without someone on your team clicking Send.</p>
+      </div>
+      <div>
+        <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 4l14 6v10c0 8-6 13-14 16C12 33 6 28 6 20V10z" fill="#00463c"/><rect x="18" y="12" width="4" height="11" rx="2" fill="#e6f5c8"/><circle cx="20" cy="28" r="2.5" fill="#ff6f59"/></svg>
+        <h3>Checks and alerts</h3><p>The numbers are cross-checked, and if a run fails or never happens, you hear about it the same morning.</p>
+      </div>
+      <div>
+        <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M8 6h18l6 6v22H8z" fill="#00463c"/><rect x="13" y="16" width="14" height="3" rx="1.5" fill="#e6f5c8"/><rect x="13" y="22" width="14" height="3" rx="1.5" fill="#e6f5c8"/><rect x="13" y="28" width="9" height="3" rx="1.5" fill="#e6f5c8"/></svg>
+        <h3>Private and documented</h3><p>Passwords stay in secure storage, customer details aren’t kept, and you get plain notes on how it all works.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="services">
+  <div class="wrap">
+    <h2>What I can automate in your business</h2>
+    <p class="sub">The featured project is reporting. The same approach, pulling the data, doing the tedious part, checking it and letting a person approve, works across the business.</p>
+    <div class="areas" id="areas"></div>
+    <div class="care">
+      <div><h3>Ongoing care</h3><p>Websites change and needs grow. A monthly plan keeps everything running, watches for failures and covers small changes as you ask for them.</p></div>
+      <a class="btn main" href="#contact">Talk about your business</a>
+    </div>
+  </div>
+</section>
+
+<section class="band contact" id="contact">
+  <div class="wrap cgrid">
+    <div>
+      <h2>Have a report or task that eats your week?</h2>
+      <p>Reporting, admin, sales follow-up or something that doesn’t fit a box: tell me what it is and where the information lives. I’ll tell you honestly whether it’s worth automating and what it would take.</p>
+    </div>
+    <div class="mail">
+      <small>Email</small>
+      <b id="email">srod8730@gmail.com</b>
+      <a class="btn main" id="mailto" href="mailto:srod8730@gmail.com?subject=Automation%20question">Send me a note</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap"><span>© 2026 Sean Rodriguez · srod.dev</span><span>Small business automation, built carefully</span></div></footer>
+
+<script>
+{
+  // Sample excerpt: made-up dealers and numbers.
+  const data = [
+    { name: 'Lakeside Motors', group: 'Lakeside', n: [4, 21, 18, 196, 170], p: [['Priority One', [1, 5, 4, 41, 38]], ['A+', [0, 3, 2, 30, 22]], ['IntelliCare', [2, 9, 8, 85, 77]], ['BudgetCare', [1, 4, 4, 40, 33]]] },
+    { name: 'Hillcrest Auto', group: '', n: [2, 12, 9, 118, 96], p: [['Priority One', [1, 4, 3, 38, 30]], ['IntelliCare', [1, 6, 5, 61, 50]], ['Hi-Tech', [0, 2, 1, 19, 16]]] },
+  ];
+  const td = (a) => a.map((v) => `<td>${v}</td>`).join('');
+  const areas = [
+    ['Reporting and dashboards', 'Weekly and monthly numbers pulled from the portals and spreadsheets you already use, built into a clean PDF or email.', ['Sales and performance reports', 'Breakdowns nobody has time to count', 'Leadership summaries']],
+    ['Back office and admin', 'The repetitive paperwork that eats an office manager’s day.', ['Invoices and payment reminders', 'Bookkeeping and month-end prep', 'Filing and record keeping']],
+    ['Sales and customer follow-up', 'Making sure no lead or customer slips through the cracks.', ['Lead intake into your CRM', 'Follow-up and renewal reminders', 'Quote and proposal drafts']],
+    ['Documents and email', 'AI that reads what comes in and does the first pass for you.', ['Pull details out of forms and PDFs', 'Sort and route the inbox', 'Draft replies for a person to send']],
+    ['Operations and scheduling', 'Keeping the day-to-day running without the copy and paste.', ['Appointment and staff scheduling', 'Customer and new-hire onboarding', 'Inventory and stock alerts']],
+    ['Connecting your tools', 'Getting the systems you already pay for to talk to each other.', ['Portals without an export', 'Spreadsheets, CRMs and email', 'Alerts when something looks off']],
+  ];
+  document.getElementById('areas').innerHTML = areas.map(([h, p, l], i) =>
+    `<div class="card${i === 0 ? ' lead' : ''}"><h3>${h}</h3><p>${p}</p><ul>${l.map((x) => `<li>${x}</li>`).join('')}</ul></div>`).join('');
+  document.getElementById('rows').innerHTML = data.map((d) =>
+    `<tr class="d"><td>${d.name}</td><td>${d.group}</td>${td(d.n)}</tr>` +
+    d.p.map(([n, v]) => `<tr class="p"><td>└ ${n}</td><td></td>${td(v)}</tr>`).join('')).join('');
+}
+</script>
+</body>
+</html>
