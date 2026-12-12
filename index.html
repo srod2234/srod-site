@@ -5,6 +5,9 @@
 <title>Sean Rodriguez · AI automation</title>
 <meta name="claude:search" content="A one-page portfolio site for an AI automation builder who automates reports, admin and everyday business workflows for small businesses. It features a case study of an automated weekly dealer performance report, with a drawn pipeline, before-and-after time bars and a sample report. Deep green hero with lime and coral accents; like a freelancer or consultant portfolio.">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="description" content="Sean Rodriguez builds AI automations for small businesses: reports, admin and everyday business workflows, with a person approving anything that goes out.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -100,9 +103,17 @@ tr.p td:first-child{padding-left:20px}
 .grid4 svg{width:40px;height:40px;margin-bottom:12px}
 .sub{color:var(--soft);font-size:17px;margin-top:14px;max-width:44em}
 .areas{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:30px}
-.card{border:1.5px solid var(--line);border-radius:16px;padding:24px}
+.card{border:1.5px solid var(--line);border-radius:16px;padding:24px;transition:background-color .2s,border-color .2s,color .2s}
 .card.lead{background:var(--green);color:#fff;border-color:var(--green)}
 .card.lead p,.card.lead li{color:#d9ece6}
+.card p,.card li{transition:color .2s}
+@media(hover:hover){
+  .areas .card:hover{background:var(--green);color:#fff;border-color:var(--green)}
+  .areas .card:hover p,.areas .card:hover li{color:#d9ece6}
+  .areas:hover .card.lead:not(:hover){background:transparent;color:inherit;border-color:var(--line)}
+  .areas:hover .card.lead:not(:hover) p,.areas:hover .card.lead:not(:hover) li{color:var(--soft)}
+}
+@media(prefers-reduced-motion:reduce){.card,.card p,.card li{transition:none}}
 .card p{color:var(--soft);margin-top:10px}
 .card ul{margin:14px 0 0;padding-left:18px;color:var(--soft)}
 .card li{margin-top:6px}
